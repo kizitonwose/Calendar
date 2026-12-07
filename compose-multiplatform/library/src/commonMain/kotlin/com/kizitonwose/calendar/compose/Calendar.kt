@@ -326,6 +326,7 @@ public fun HeatMapCalendar(
  * is allowed. You can still scroll programmatically using the state even when it is disabled.
  * @param reverseLayout reverse the direction of scrolling and layout. When `true`, years will be
  * composed from the end to the start and [YearCalendarState.startYear] will be located at the end.
+ * The months within each year are laid out in chronological order for either value.
  * @param contentPadding a padding around the whole calendar. This will add padding for the
  * content after it has been clipped, which is not possible via [modifier] param. You can use it
  * to add a padding before the first year or after the last one. If you want to add a spacing
@@ -429,6 +430,7 @@ public fun HorizontalYearCalendar(
  * is allowed. You can still scroll programmatically using the state even when it is disabled.
  * @param reverseLayout reverse the direction of scrolling and layout. When `true`, years will be
  * composed from the end to the start and [YearCalendarState.startYear] will be located at the end.
+ * The months within each year are laid out in chronological order for either value.
  * @param contentPadding a padding around the whole calendar. This will add padding for the
  * content after it has been clipped, which is not possible via [modifier] param. You can use it
  * to add a padding before the first year or after the last one. If you want to add a spacing
